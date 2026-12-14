@@ -2,17 +2,18 @@
 
 With all the cybercrime data breaches in Australia at the moment you should do a review of your online security.
 
-I'm not a security expert, but I have done some research on current recommendations and the following is what I've 
-found.
+I'm not a security expert, but I have done some research on current best practice recommendations and tried to
+collect it all together in this documemnt.
 
 This guide was written for friends and family as a brief introduction to explain the risk, explain some concepts, 
 describe a list of things to check and a list of warning signs you should act on.  It is by no means comprehensive 
 but if you cover all or even most of this you will be much safer than doing nothing.
 
-I realize this is a fairly daunting list of things to check especially if you're not technically minded. If any 
-of this is beyond your understanding or you're not sure about something reach out to someone you trust.
+This guide is scary, boring and tedious - but it's all important.  It's also pretty daunting especially if 
+you're not technically minded. If any of this is beyond your understanding or you're not sure about something 
+reach out to someone you trust.
 
-Also, the point of this is not to scare you into action. Rather you need to be aware of what hackers are capable of
+The point of this is not to scare you into action. Rather, it's to make you aware of what crimials are capable of
 and how dedicated they are in order to understand why protecting yourself is so important.
 
 
@@ -26,10 +27,6 @@ Names, dates of birth, addresses, phone numbers, email addresses and
 customer details can help criminals identify you, impersonate you,
 target your accounts or build a more complete picture of your life.
 
-A breach does not automatically mean someone will steal your identity or
-access your accounts. But it can give criminals useful pieces of
-information that make other attacks easier --- sometimes without you
-knowing anything is happening.
 
 ### 1. The breach: collecting the pieces
 
@@ -177,37 +174,6 @@ That means the risk does not necessarily end when the original incident
 leaves the news. Exposed information can remain in circulation and be
 used much later.
 
-### What could stolen information enable?
-
-  -----------------------------------------------------------------------
-  Information exposed                 How it might be misused
-  ----------------------------------- -----------------------------------
-  Name, date of birth and address     Identity checks, impersonation and
-                                      fraudulent applications
-
-  Email address                       Targeted attacks, password-reset
-                                      attempts and account discovery
-
-  Phone number                        Impersonation, SIM-swap attempts
-                                      and attacks involving SMS codes
-
-  Customer or account numbers         Attempts to impersonate you when
-                                      dealing with a service provider
-
-  Passwords                           Direct access to accounts,
-                                      especially if passwords have been
-                                      reused
-
-  Identity documents                  More convincing identity fraud
-
-  Login or session tokens             Potential access to an account
-                                      without the usual login process
-  -----------------------------------------------------------------------
-
-The exact risk depends on what was exposed, how sensitive it is, what
-security checks the affected organisation uses and whether the
-information can be combined with other stolen data.
-
 ### The takeaway
 
 There are three important things to understand:
@@ -224,131 +190,127 @@ There are three important things to understand:
     customer can still have their information exposed or their identity
     misused.
 
-A data breach does not mean fraud or account takeover is inevitable. It
-means information about you may now be in the hands of people who can
-use it to make those things more likely.
-
-**The real question is not simply "Did they steal my password or credit
-card?" It is "What could someone do with the information they now have
-about me --- especially when they combine it with information from
-elsewhere?"**
-
-That is why data breaches matter to everyday Australians, even when no
-financial details have been exposed.
-
 
 
 ## Two Factor Authentication
 
-One of the main ways to protect yourself is with good two-factor authentication (also known as 2fa, multl-factor 
-authentication or mfa). This is where you login to an account and you have to perform an additional step (the 
+One of the main ways to protect yourself is with good two-factor authentication also known as 2FA, multi-factor 
+authentication or MFA. This is where you login to an account and you have to perform an additional step (the 
 "second factor") to prove who you are. 
 
 Often two factor authentication is done by receiving a code via text message or email that you enter to finish 
-the login. The problem is that neither text messages nor email are particularly secure 2fa methods. 
+the login. The problem is that neither text messages nor email are particularly secure 2FA methods. 
 
-You should be using an authenticator app or passkeys (see below) for 2fa.
+You should be using an Passkeys or an authenticator app for all 2FA authentication.
+
+### Passkeys
+
+Passkeys are the the most secure authentication method that doesn't involve hardware keys. 
+
+* They use strong encryption algorithms
+* They are tied to the domain of the account - so phishing attempts don't work
+* They require a password manager to store the Passkeys
+
+If a site supports Passkeys then use them and disable weaker authentication methods.
+
+
+### Authenticator App
+
+An authenticator app generates codes that can be used for 2FA.  The provide good authentication
+security but not as good as Passkeys.
+
+Authenticator apps are typically installed on your phone.
+
+I recommend 1Password or Google Authenticator.
+
 
 ## Password Manager
 
-Get a password manager - this is an app that stores all your password and auto fills them when you go to login.  
+A password manager stores your passwords in a strongly encrypted store, can generate new strong passwords, 
+can store passkeys and can automatically fill out login forms.
+
 Not only does it safely store your passwords, it won’t automatically fill in your passwords if you’re on the 
 wrong site (eg: a scam site) so you're more protected from phishing scams.
 
 I recommend 1Password. I do not recommend LastPass or any app that’s free.  I do not recommend the password 
-management in your browser or operating system (although these are better than nothing).  Its worth paying for 
-the security and the ability to use it anywhere.
+management in your browser or operating system (although these are secure, they're less convenvient as they 
+often don't work across devices or platforms).  Its worth paying for the security and the ability to use it anywhere.
 
-You need this because:
+You need a password manager because:
 
 * Using the same password everywhere is not safe.
 * Using variations on a password across multiple sites it not safe.
 * Having a little black book of passwords is not safe.
 * Having an email or text file with passwords is not safe.
   
-You need a password manager and you need long randomly generated passwords and then you need 2fa on top of this...
-
 Usually the password manager will come with a browser extension that you install on your desktop PC and a phone 
-app you install on your phone.
+app you install on your phone so you can use it everywhere you need to authenticate yourself.
 
-## Authenticator App
-
-Get an authenticator app - these generate codes that can be used for 2fa instead of text messages or emails. 
-
-I recommend 1Password or Google Authenticator.
-
-These come as apps you install on your phone.
-
-## Passkeys
-
-If a site supports Passkeys then use them and disable weaker authentication methods.
-
-Passkeys offer excellent security and are tied to the domain of the account - so phishing attempts don't work.
-
-If you have a password manager, they typically also store Passkeys.
 
 ## Check List
 
-1. Check that your mobile phone provider account (Telstra, Optus, Aldi, Amaysim etc…) has any and all two-factor 
-   authentication enabled. This is the only place where text messages for 2fa is acceptable.
+Here's a list of things you should check/update right now:
 
-2. Check all your important accounts (bank accounts, myGov, Services NSW etc…) have 2fa enabled using an authenticator
-   app or passkeys - not text message or email. If these accounts are currently configured with text message or email 
-   for 2fa then disable those options after setting up an authenticator or passkey.  For banks, the authenticator app 
+1. Check that your mobile phone provider account (Telstra, Optus, Aldi, Amaysim etc…) has any and all two-factor 
+   authentication enabled. This is the only place where text messages for 2FA is acceptable.
+
+2. Check all your important accounts (bank accounts, myGov, Services NSW etc…) have 2FA enabled using an authenticator
+   app or Passkeys - not text message or email. If these accounts are currently configured with text message or email 
+   for 2FA then disable those options after setting up an authenticator or Passkey.  For banks, the authenticator app 
    is often the bank app itself.
 
-3. Make sure your email has 2fa enabled for web login. 
+3. Make sure your email has 2FA enabled for web login. 
 
 4. If you use a desktop or mobile phone email program (eg Office Outlook, Thunderbird, mobile phone email app etc) 
-   enable OAuth2 authentication.  Alternatively, you can use app specific passwords, but be aware these are less secure 
-   so make sure the devices using those passwords are physically secure and protected by secure login.
+   enable OAuth2 authentication where possible.  Where not possible, use app specific passwords, but be aware these 
+   are less secure so make sure the devices using those passwords are physically secure and protected by secure login.
 
 5. For sites that support it, generate and save recovery codes. If you lose your authenticator app or device this is 
    your way back in. I recommend storing these in your password manager as an encrypted note. Alternatively they can 
    be stored on printed paper or an encrypted USB drive that’s physically secured. They should not be stored in an 
    email or plain text file on your computer.
 
-6. Make sure your phone is secure - strong pin, face recognition and other biometrics are all helpful.  Turn off lock 
+6. Make sure your phone is secure - strong pin, facial recognition and other biometrics are all helpful.  Turn off lock 
    screen notification previews for sensitive data (you should have to unlock your phone to read anything sensitive - 
-   especially 2fa codes).  Enable theft protection and remote wipe features.  Make sure your phone auto-locks itself 
+   especially 2FA codes).  Enable theft protection and remote wipe features.  Make sure your phone auto-locks itself 
    on a short timeout. Install all latest updates.
 
 7. Reduce the daily limits on your bank accounts to the minimum.  Not only does this reduce what someone can steal 
    it also improves your chances of the bank compensating any loss.  (Note that if you reduce limits to zero you may 
-   not be able to restore them without a  call to the bank.  eg: with CommBank if you set all your daily limits to 
+   not be able to restore them without a call to the bank.  eg: with CommBank if you set all your daily limits to 
    zero you can’t lift them again without calling the bank - this is a good safety net if you suspect a breach since 
-   hackers can’t increase it again)
+   crimials can’t increase it again)
 
 8. Turn on transaction notifications on all bank accounts for all outgoing transactions and card payments - this gives 
    both peace of mind and timeliness to act if something goes bad.
 
-9. Make sure your PC is fully updated - this means Windows 11 with all security patches and operating system updates.  
+9. Make sure your PC is fully updated - this means Windows 11 with all security patches and operating system updates. 
    Windows 7, 8 and 10 are no longer considered secure.  For other operating systems, check they're still providing 
-   security updates. Also make sure your browser (Chrome, Edge, Firefox) is up to date.  All the 2fa in the world can’t 
+   security updates. Also make sure your browser (Chrome, Edge, Firefox) is up to date.  All the 2FA in the world can’t 
    protect you if something else on your PC can get access once you’ve logged in.  (eg: a rogue script that watches for 
    when you login to your bank and then initiates a transfer).  Note: it’s the security holes in the old version of 
-   software that hackers are most likely exploit - because those security holes are known.  "Day zero" attacks using 
+   software that crimials are most likely exploit - because those security holes are known.  "Day zero" attacks using 
    previously unknown weaknesses are actually quite rare.  If you must run old software, don't use that device for 
    banking or anything else important. 
 
-10. Stop using your physical credit card in physical stores - instead use Apple Pay or Google Wallet on your phone. When you
-    use your physical card the vendor gets your card number and details.  When you use your phone they get a token that 
-    can't be used on any other transactions.  If the store suffers a data breach your card can't be leaked because they don't
-    have it - just a useless token. 
+10. Stop using your physical credit card in physical stores - instead use Apple Pay or Google Wallet on your phone. When 
+    you use your physical card the vendor gets your card number and details.  When you use your phone they get a token 
+    that can't be used on any other transactions.  If the store suffers a data breach your card can't be leaked because 
+    they don't have it - just a useless token. 
 
 11. Be extremely suspicious of any and all links in emails, links in text messages and unsolicited phone calls – aka 
     phishing.  This is probably the weakest point - we’re human and it’s all too easy to accidentally click a link that 
-    looks legit.  Be particularly wary when a message seems relevant or timely as this is an approach hackers rely on - 
+    looks legit.  Be particularly wary when a message seems relevant or timely as this is an approach crimials rely on - 
     send enough phishing messages and by chance, some will land with someone where the timing seems that it must be 
     real.  Password managers help here too because they’ll recognize you’re on the wrong site and won’t fill out
     login forms. 
 
 12. Make sure you have multiple backups of anything important, ideally offline/disconnected so it can't be ransomed.
 
-13. If you have registered domains, make sure you have 2fa on your domain registrar  - especially domains used for email.
+13. If you have registered domains, make sure you have 2FA on your domain registrar  - especially domains used for email.
 
-14. Once you've installed your password manager, it's worth going through all the sites you login into and change the
-    password by generating one in the password manager, setup 2fa if it's an option and storing recovery codes.
+14. Once you've installed your password manager, it's worth going through all the sites you login into and changing the
+    password by generating one in the password manager, setting up 2FA if it's an option and storing recovery codes.
 
 ## What to Watch Out For
 
