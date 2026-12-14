@@ -331,18 +331,23 @@ If you have a password manager, they typically also store Passkeys.
    previously unknown weaknesses are actually quite rare.  If you must run old software, don't use that device for 
    banking or anything else important. 
 
-10. Be extremely suspicious of any and all links in emails, links in text messages and unsolicited phone calls – aka 
+10. Stop using your physical credit card in physical stores - instead use Apple Pay or Google Wallet on your phone. When you
+    use your physical card the vendor gets your card number and details.  When you use your phone they get a token that 
+    can't be used on any other transactions.  If the store suffers a data breach your card can't be leaked because they don't
+    have it - just a useless token. 
+
+11. Be extremely suspicious of any and all links in emails, links in text messages and unsolicited phone calls – aka 
     phishing.  This is probably the weakest point - we’re human and it’s all too easy to accidentally click a link that 
     looks legit.  Be particularly wary when a message seems relevant or timely as this is an approach hackers rely on - 
     send enough phishing messages and by chance, some will land with someone where the timing seems that it must be 
     real.  Password managers help here too because they’ll recognize you’re on the wrong site and won’t fill out
     login forms. 
 
-11. Make sure you have multiple backups of anything important, ideally offline/disconnected so it can't be ransomed.
+12. Make sure you have multiple backups of anything important, ideally offline/disconnected so it can't be ransomed.
 
-12. If you have registered domains, make sure you have 2fa on your domain registrar  - especially domains used for email.
+13. If you have registered domains, make sure you have 2fa on your domain registrar  - especially domains used for email.
 
-13. Once you've installed your password manager, it's worth going through all the sites you login into and change the
+14. Once you've installed your password manager, it's worth going through all the sites you login into and change the
     password by generating one in the password manager, setup 2fa if it's an option and storing recovery codes.
 
 ## What to Watch Out For
