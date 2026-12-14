@@ -5,155 +5,236 @@ With all the cybercrime data breaches in Australia at the moment you should do a
 I'm not a security expert, but I have done some research on current recommendations and the following is what I've 
 found.
 
-This guide was written for family members as a brief introduction to a couple of concepts, a list of things to 
-check and list of warning signs you should act on.  It is by no means comprehensive but if you cover all or even 
-most of this you will be much safer than doing nothing.
+This guide was written for friends and family as a brief introduction to explain the risk, explain some concepts, 
+describe a list of things to check and a list of warning signs you should act on.  It is by no means comprehensive 
+but if you cover all or even most of this you will be much safer than doing nothing.
 
 I realize this is a fairly daunting list of things to check especially if you're not technically minded. If any 
 of this is beyond your understanding or you're not sure about something reach out to someone you trust.
 
-Don't put this off. If you do, then you're basically the golden goose the hackers are actively looking for 
-right now.
+Also, the point of this is not to scare you into action. Rather you need to be aware of what hackers are capable of
+and how dedicated they are in order to understand why protecting yourself is so important.
 
 
-## Anatomy of a scam: Why a data breach matters
+## The Risk Posed by Data Breaches
 
-The biggest misconception about data breaches is that your information
-is only valuable if someone gets your password or credit card details.
+A common reaction to a data breach is: *"They didn't get passwords or
+credit card details, so what's the problem?"*
 
-That's simply not true.
+The problem is that personal information is valuable in its own right.
+Names, dates of birth, addresses, phone numbers, email addresses and
+customer details can help criminals identify you, impersonate you,
+target your accounts or build a more complete picture of your life.
 
-Your personal information is valuable in its own right. It can be used
-to build a convincing picture of who you are, impersonate you, gain your
-trust and eventually steal your money or identity.
+A breach does not automatically mean someone will steal your identity or
+access your accounts. But it can give criminals useful pieces of
+information that make other attacks easier --- sometimes without you
+knowing anything is happening.
 
-Here's how it typically works.
+### 1. The breach: collecting the pieces
 
-### 1. The data breach -- collecting the pieces
-
-A company suffers a data breach. The stolen information might include:
+When an organisation is breached, the information exposed can include:
 
 -   Full name and date of birth.
 -   Home address and previous addresses.
 -   Email address and phone number.
--   Customer or account numbers.
--   Medicare or other identification details.
--   Information about services you've used, purchases or interactions
-    with the company.
+-   Customer, membership or account numbers.
+-   Details of services, purchases or interactions with the
+    organisation.
+-   Copies or details of identity documents, in some incidents.
 
-No passwords or credit card numbers need to be involved.
+Passwords and payment-card details are not the only information worth
+stealing. Personal details can help criminals answer identity-check
+questions, impersonate customers or make fraudulent requests seem
+genuine.
 
-**The important point:** Each piece of information helps establish your
-identity. Together, they can paint a remarkably detailed picture of you.
+**The key point:** Information that seems harmless on its own can become
+much more useful when combined with other information.
 
-### 2. Building a profile -- joining the dots
+### 2. Joining the dots: building a picture of you
 
-Stolen information doesn't necessarily stay in one database. Criminals
-can combine it with information from other breaches, social media,
-public records and other sources.
+Stolen information does not necessarily stay in one database or one
+breach. Criminals may combine it with information from other breaches,
+public records, social media and other sources.
 
-They can potentially establish:
+Over time, they may build a profile that reveals:
 
--   Where you live and how to contact you.
--   Which companies you deal with.
--   Your date of birth and other identity details.
--   Which services you might be expecting correspondence from.
+-   Who you are and where you live.
+-   How to contact you.
+-   Which organisations and services you deal with.
+-   Details that may help them pass identity checks or account-recovery
+    questions.
+-   Which accounts or services might be worth targeting.
 
-What looks like harmless information in isolation can become quite
-powerful when combined.
+Each additional breach can add another piece to the picture. Information
+exposed today may also be combined with information stolen years ago.
 
-### 3. The approach -- making the scam believable
+### 3. Impersonation: using your identity
 
-Now comes the actual scam.
+A criminal may use stolen personal details to convince an organisation
+that they are you.
 
-You receive a text, email or phone call that appears to come from a
-legitimate organisation.
+Depending on the organisation's identity checks and security processes,
+they might attempt to:
 
-For example:
+-   Open an account or obtain a service in your name.
+-   Apply for credit or make fraudulent applications.
+-   Take control of an existing account.
+-   Change contact or recovery details.
+-   Obtain a replacement SIM or transfer your phone number.
 
--   A message from your health insurer about a claim.
--   A call from your telecommunications provider about your account.
--   An email from a government agency.
--   A message about a delivery, payment or service you actually use.
+They may not need your password. Some processes rely partly on personal
+information to establish identity. If those checks are weak, stolen
+details can help an attacker get further than they should.
 
-The criminal may already know your name, address, date of birth or
-customer details.
+You might only discover the problem when an unexpected bill arrives, an
+account stops working, a credit application is rejected or an
+organisation contacts you about something you did not do.
 
-This makes the communication much more convincing than a random phishing
-email.
+### 4. Account takeover: getting into accounts you already use
 
-**They aren't just guessing who you are. They have information that
-makes them appear legitimate.**
+A data breach can also make it easier for criminals to access existing
+accounts, especially when the stolen information is combined with other
+weaknesses.
 
-### 4. Exploitation -- getting what they really want
+Examples include:
 
-The objective is usually to persuade you to do something:
+-   **Password reuse:** If a password exposed by one service is also
+    used elsewhere, criminals can automatically try it against other
+    services. This is known as *credential stuffing*.
+-   **Account recovery abuse:** Personal details from a breach may help
+    an attacker answer security questions or convince a service provider
+    to reset an account.
+-   **Email account compromise:** Access to your email can allow
+    criminals to read private correspondence, monitor services you use
+    and attempt password resets for other accounts.
+-   **SIM swapping:** If criminals can persuade a telco to transfer your
+    number to a SIM they control, they may receive calls and SMS codes
+    intended for you.
+-   **Stolen login sessions:** In some attacks, criminals steal a
+    session token from a compromised device or browser. This can let
+    them use an account without knowing its password or entering a 2FA
+    code.
 
--   Reveal a password or authentication code.
--   Approve a login or transaction.
--   Reset an account password.
--   Provide additional identity documents.
--   Transfer money to a supposedly safe account.
--   Give them access to your email or other accounts.
+These attacks do not all result directly from a data breach. But exposed
+personal information can help an attacker carry them out, and a breach
+may be one part of a larger chain of events.
 
-The stolen data is often just the starting point. The ultimate objective
-is to gain access to something valuable.
+### 5. Direct attacks on organisations: you may not be involved at all
 
-### 5. The longer game -- the information doesn't expire
+Not every attack depends on tricking an individual customer.
 
-This is perhaps the most overlooked aspect of data breaches.
+Criminals may exploit weaknesses in the organisation that holds the
+information, such as:
 
-Unlike a stolen credit card, which can be cancelled, your:
+-   A software vulnerability in a website or server.
+-   An exposed database or poorly secured online service.
+-   A compromised employee or administrator account.
+-   Inadequate access controls that allow information to be viewed or
+    downloaded by unauthorised people.
 
--   Name doesn't change.
--   Date of birth doesn't change.
--   Home address may remain the same for years.
--   Historical customer and identity details may remain useful
-    indefinitely.
+In these situations, a customer can have strong passwords, use 2FA and
+behave carefully online, yet still have their information exposed.
 
-Criminals can keep this information and use it months or even years
-later, potentially combining it with information from future breaches.
+The same principle applies after a breach: criminals may use the stolen
+data themselves, sell it to others or combine it with information from
+elsewhere.
 
-### A real-world Australian example
+### 6. The hidden danger: access you might not notice
 
-Consider the recent breaches involving Woolworths and Australia Post.
+Some criminals want to steal money immediately. Others may prefer to
+gain access quietly and use it over time.
 
--   Woolworths: approximately 14 million customer records.
--   Australia Post: approximately 5 million customer records.
--   Neither breach reportedly exposed banking or credit card details.
+For example, someone with access to an email account might:
 
-Yet the exposed names, addresses, phone numbers, email addresses and
-dates of birth provide criminals with valuable material for targeted
-scams and identity-related fraud.
+-   Read correspondence to learn about your finances, services and
+    personal relationships.
+-   Set up forwarding rules to receive copies of messages.
+-   Look for password-reset emails and account notifications.
+-   Change recovery details or notification settings.
+-   Use the account to make convincing requests to your contacts.
 
-The Australian Government's guidance recognises that personal
-information exposed in a breach can be used for scams and identity
-theft.
+You might continue using the account normally while someone else also
+has access.
+
+This is one reason email accounts deserve particularly strong
+protection: they are often used to recover access to many other online
+services.
+
+### 7. Why the information can remain dangerous for years
+
+A stolen credit card can usually be cancelled and replaced. Much
+personal information is harder to change.
+
+-   Your date of birth does not change.
+-   Your name and address may remain useful identifiers for a long time.
+-   Historical customer details may continue to be used in identity
+    checks.
+-   Information from an old breach can be combined with details from a
+    newer one.
+
+That means the risk does not necessarily end when the original incident
+leaves the news. Exposed information can remain in circulation and be
+used much later.
+
+### What could stolen information enable?
+
+  -----------------------------------------------------------------------
+  Information exposed                 How it might be misused
+  ----------------------------------- -----------------------------------
+  Name, date of birth and address     Identity checks, impersonation and
+                                      fraudulent applications
+
+  Email address                       Targeted attacks, password-reset
+                                      attempts and account discovery
+
+  Phone number                        Impersonation, SIM-swap attempts
+                                      and attacks involving SMS codes
+
+  Customer or account numbers         Attempts to impersonate you when
+                                      dealing with a service provider
+
+  Passwords                           Direct access to accounts,
+                                      especially if passwords have been
+                                      reused
+
+  Identity documents                  More convincing identity fraud
+
+  Login or session tokens             Potential access to an account
+                                      without the usual login process
+  -----------------------------------------------------------------------
+
+The exact risk depends on what was exposed, how sensitive it is, what
+security checks the affected organisation uses and whether the
+information can be combined with other stolen data.
 
 ### The takeaway
 
-1.  **Your personal information is valuable.** You don't need to lose a
-    password or credit card number for a breach to have serious
-    consequences.
-2.  **Information becomes more dangerous when combined.** Details from
-    several seemingly harmless breaches can be assembled into a
-    convincing identity profile.
-3.  **The ultimate target is often you, not your computer.** Criminals
-    use the information to gain your confidence, manipulate you into
-    revealing more information or persuade you to authorise something
-    you shouldn't.
+There are three important things to understand:
 
-And perhaps the most important distinction:
+1.  **Personal information is valuable even when passwords and credit
+    cards are not stolen.** It can help criminals impersonate you, pass
+    identity checks or target your accounts.
+2.  **The danger often comes from combining information.** Details from
+    several breaches can create a much more complete picture of a person
+    than any one breach provides.
+3.  **You do not necessarily have to make a mistake to be affected.**
+    Criminals can exploit weaknesses in organisations, account-recovery
+    processes, software and telecommunications systems. A careful
+    customer can still have their information exposed or their identity
+    misused.
 
-**A data breach doesn't necessarily mean you're going to become a victim
-of fraud. It means you've potentially become a much easier target.**
+A data breach does not mean fraud or account takeover is inevitable. It
+means information about you may now be in the hands of people who can
+use it to make those things more likely.
 
-That's why these breaches matter - even when no
-financial information has been stolen.
+**The real question is not simply "Did they steal my password or credit
+card?" It is "What could someone do with the information they now have
+about me --- especially when they combine it with information from
+elsewhere?"**
 
-*The key message: A breach is not just about what criminals stole. It's
-about what they can do with it --- especially when they combine it with
-information from elsewhere.*
+That is why data breaches matter to everyday Australians, even when no
+financial details have been exposed.
 
 
 
