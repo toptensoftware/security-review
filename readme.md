@@ -104,8 +104,8 @@ If you have a password manager, they typically also store Passkeys.
 
 10. Be extremely suspicious of any and all links in emails, links in text messages and unsolicited phone calls – aka 
     phishing.  This is probably the weakest point - we’re human and it’s all too easy to accidentally click a link that 
-    looks legit.  Be particularly wary when a message seems relevant or timely as this is an approach hackers rely on 
-    - send enough phishing messages and by chance, some will land with someone where the timing seems that it must be 
+    looks legit.  Be particularly wary when a message seems relevant or timely as this is an approach hackers rely on - 
+    send enough phishing messages and by chance, some will land with someone where the timing seems that it must be 
     real.  Password managers help here too because they’ll recognize you’re on the wrong site and won’t fill out
     login forms. 
 
