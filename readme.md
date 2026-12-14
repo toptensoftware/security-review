@@ -14,7 +14,8 @@ you're not technically minded. If any of this is beyond your understanding or yo
 reach out to someone you trust.
 
 The point of this is not to scare you into action. Rather, it's to make you aware of what crimials are capable of
-and how dedicated they are in order to understand why protecting yourself is so important.
+and how determined they are.  Once you understand that, it's easier to see why protecting yourself is so important.
+
 
 
 ## The Risk Posed by Data Breaches
@@ -96,7 +97,7 @@ A password manager is an essential tool for managing your online security.  It c
 * store passkeys
 * automatically fill out login forms
 
-Not only does as password manager safely store your passwords, it won’t automatically fill in your 
+Not only does a password manager safely store your passwords, it won’t automatically fill in your 
 passwords if you’re on the wrong site (eg: a scam site) so you're more protected from phishing scams.
 
 I recommend 1Password. I do not recommend LastPass or any app that’s free.  I do not recommend the password 
